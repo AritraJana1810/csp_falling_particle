@@ -41,8 +41,6 @@ This project was completed with assistance from Claude (Anthropic), an AI assist
 
 **What the AI assisted with**
 - Writing and debugging parts of the Python model code
-- Drafting and editing the written report
-- Building the presentation slides, figures and speaker notes
 
 **What I did and verified myself**
 - Defined the problem, modelling approach and engineering assumptions
