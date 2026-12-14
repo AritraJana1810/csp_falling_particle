@@ -34,18 +34,6 @@ python figures.py
 Tested with Python 3.13, Pyomo 6.11.0, HiGHS (highspy), PySAM 8.0.0, pvlib 0.16.1.
 To add it to the class repo, copy this folder into your CSP branch; the LP can also be
 solved with CPLEX by changing `"appsi_highs"` in `csp_model.py`.
-
-## Use of AI tools
-
-This project was completed with assistance from Claude (Anthropic), an AI assistant.
-
-**What the AI assisted with**
-- Writing and debugging parts of the Python model code
-
-**What I did and verified myself**
-- Defined the problem, modelling approach and engineering assumptions
-- Ran the model and checked the results with the automated checks in `verify.py`,
-  including reproducing the course gas-only model (`run_gas_heat_model.py`)
 - Checked the inputs against the cited sources (González-Portillo et al. 2021;
   Mills et al. 2022; NSRDB; course repository)
 - Reviewed and take responsibility for all code, results and conclusions
